@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenora AI — Immersive Digital Engineering & AI Solutions</title>
+    <meta name="description" content="Zenora AI builds high-performance SaaS platforms, custom neural solutions, mobile applications, and zero-friction business automations.">
+    
+    <!-- SEO and Social Metadata -->
+    <meta property="og:title" content="Zenora AI — Immersive Digital Engineering">
+    <meta property="og:description" content="SaaS, Custom Software, AI, Mobile Apps, and Web platforms built with advanced motion design.">
+    <meta property="og:image" content="assets/logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styling -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="loading-state">
+
+    <!-- Ambient Grid Canvas Background -->
+    <canvas id="intelligence-canvas"></canvas>
+    <div class="ambient-glow"></div>
+
+    <!-- Entrance Portal / Gate -->
+    <div id="gate-portal">
+        <div class="portal-content">
+            <div class="portal-logo-container">
+                <img src="assets/logo.png" alt="Zenora AI Logo" class="portal-logo" id="portal-logo-img">
+            </div>
+            <div class="portal-ring"></div>
+            <div class="portal-ring ring-outer"></div>
+            <h1 class="portal-title">ZENORA AI</h1>
+            <p class="portal-subtitle">INTELLIGENCE SHAPED INTO CODE</p>
+            <button class="portal-btn" id="enter-btn">
+                <span class="btn-text">ENTER EXPERIENCE</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="main-header hide-element">
+        <div class="header-container">
+            <a href="#" class="logo-link">
+                <img src="assets/logo.png" alt="Zenora Logo" class="header-logo">
+                <span class="logo-text">ZENORA</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#hero" class="nav-item active">GENESIS</a>
+                <a href="#vision" class="nav-item">VISION</a>
+                <a href="#services-pin" class="nav-item">SPECTRUM</a>
+                <a href="#process" class="nav-item">SYNTHESIS</a>
+                <a href="portfolio.html" class="nav-item">PORTFOLIO</a>
+                <a href="#contact" class="nav-item">CONVERGENCE</a>
+            </nav>
+            
+            <div class="header-controls">
+                <button class="audio-toggle-btn" id="audio-toggle" title="Toggle Sound">
+                    <span class="sound-text">AMBIENT OFF</span>
+                    <div class="sound-wave" id="sound-visualizer">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Layout Content -->
+    <main class="main-content hide-element">
+        
+        <!-- Section 1: Hero (Genesis) -->
+        <section id="hero" class="full-screen-section">
+            <div class="hero-content">
+                <div class="badge">ZENORA DIGITAL ENGINE</div>
+                <h1 class="hero-title animate-text">
+                    <span>INTELLIGENCE</span>
+                    <span class="gradient-text">SHAPED INTO</span>
+                    <span>CODE</span>
+                </h1>
+                <p class="hero-subtitle animate-text-delayed">
+                    We architect high-performance SaaS platforms, tailored custom software, intelligent neural networks, and automated business workflows.
+                </p>
+                <div class="hero-actions">
+                    <a href="#services-pin" class="cta-button primary-btn">
+                        <span>EXPLORE SERVICES</span>
+                        <svg viewBox="0 0 24 24" class="btn-arrow"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="#contact" class="cta-button secondary-btn">CONNECT NOW</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse-icon">
+                    <div class="wheel"></div>
+                </div>
+                <span>SCROLL DOWN</span>
+            </div>
+        </section>
+
+        <!-- Section 2: Vision -->
+        <section id="vision" class="full-screen-section">
+            <div class="section-container">
+                <div class="badge">THE CATALYST</div>
+                <div class="vision-text-wrap">
+                    <p class="vision-paragraph" id="vision-text">
+                        We believe digital ecosystems should adapt, not just execute. Zenora AI bridges human intention with autonomous systems engineering, turning complexity into responsive code architectures that scale indefinitely.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Services Horizontal Scroll (Spectrum) -->
+        <section id="services-pin" class="horizontal-scroll-section">
+            <div class="horizontal-wrapper">
+                
+                <!-- Slide 1: Services Intro Title -->
+                <div class="horizontal-slide intro-slide">
+                    <div class="intro-slide-content">
+                        <div class="badge">THE SERVICES SPECTRUM</div>
+                        <h2 class="slide-title">WHAT WE<br><span class="gradient-text">ARCHITECT</span></h2>
+                        <p class="slide-desc">
+                            Scroll horizontally to explore our deep engineering capabilities across software, automation, and AI.
+                        </p>
+                        <div class="slide-arrow-hint">
+                            <span>SCROLL TO EXPLORE</span>
+                            <svg viewBox="0 0 24 24" class="hint-arrow"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: SaaS Development -->
+                <div class="horizontal-slide service-slide" data-theme="saas">
+                    <div class="service-card glass-panel">
+                        <div class="card-glow"></div>
+                        <div class="card-icon-wrap">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-number">01</span>
+                            <h3 class="card-title">SaaS Development</h3>
+                            <p class="card-text">
+                                Architecting cloud-native, multi-tenant software ecosystems. We engineer secure APIs, granular database structures, and high-performance frontend interfaces that guarantee sub-second latency and absolute reliability.
+                            </p>
+                            <ul class="card-specs">
+                                <li>Multi-tenant architecture</li>
+                                <li>Global serverless scaling</li>
+                                <li>Real-time sync engines</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Custom Software Development -->
+                <div class="horizontal-slide service-slide" data-theme="custom">
+                    <div class="service-card glass-panel">
+                        <div class="card-glow"></div>
+                        <div class="card-icon-wrap">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                        <span class="card-number">02</span>
+                        <h3 class="card-title">Custom Software</h3>
+                        <p class="card-text">
+                            Developing robust, bespoke business backends and complex integrations. We dissect your enterprise workflows to forge decoupled code architectures that bridge legacy gaps and empower high throughput computation.
+                        </p>
+                        <ul class="card-specs">
+                            <li>Decoupled microservices</li>
+                            <li>Custom integration fabrics</li>
+                            <li>Enterprise data pipelines</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4: AI Solutions -->
+                <div class="horizontal-slide service-slide" data-theme="ai">
+                    <div class="service-card glass-panel">
+                        <div class="card-glow"></div>
+                        <div class="card-icon-wrap">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                        <span class="card-number">03</span>
+                        <h3 class="card-title">AI Solutions</h3>
+                        <p class="card-text">
+                            Infusing machine intelligence directly into operations. From deploying localized Large Language Models (LLMs) to neural agent networks and pattern predictive systems, we unlock autonomous decision loops.
+                        </p>
+                        <ul class="card-specs">
+                            <li>LLM Fine-Tuning & RAG</li>
+                            <li>Autonomous Agent Nets</li>
+                            <li>Machine Learning pipelines</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5: Business Automation -->
+                <div class="horizontal-slide service-slide" data-theme="automation">
+                    <div class="service-card glass-panel">
+                        <div class="card-glow"></div>
+                        <div class="card-icon-wrap">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14M22 4L12 14.01l-3-3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                        <span class="card-number">04</span>
+                        <h3 class="card-title">Business Automation</h3>
+                        <p class="card-text">
+                            Eliminating operational friction with automated flows. We replace human pipeline bottlenecks with event-driven software nodes, orchestrating integrations across communication channels and databases.
+                        </p>
+                        <ul class="card-specs">
+                            <li>Event-driven architecture</li>
+                            <li>Integration nodes</li>
+                            <li>Frictionless trigger engines</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Mobile Apps -->
+                <div class="horizontal-slide service-slide" data-theme="mobile">
+                    <div class="service-card glass-panel">
+                        <div class="card-glow"></div>
+                        <div class="card-icon-wrap">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 18h.01" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                        <span class="card-number">05</span>
+                        <h3 class="card-title">Mobile Apps</h3>
+                        <p class="card-text">
+                            Creating fluid touch interfaces. We design and compile native iOS and Android packages, focusing on haptic feedback patterns, fast load sequences, and offline synchronization capabilities.
+                        </p>
+                        <ul class="card-specs">
+                            <li>React Native & Flutter</li>
+                            <li>Offline-first database</li>
+                            <li>Haptic native design</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 7: Web Development -->
+                <div class="horizontal-slide service-slide" data-theme="web">
+                    <div class="service-card glass-panel">
+                        <div class="card-glow"></div>
+                        <div class="card-icon-wrap">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24"><path d="M18 10h-4V6a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2v-4a2 2 0 00-2-2z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                        <span class="card-number">06</span>
+                        <h3 class="card-title">Web Development</h3>
+                        <p class="card-text">
+                            Building immersive, interactive digital canvases. We merge standard web protocols with smooth animation layers to establish high-retention frontends that showcase your brand story organically.
+                        </p>
+                        <ul class="card-specs">
+                            <li>Interactive GSAP motion</li>
+                            <li>WebGL canvas components</li>
+                            <li>SEO-optimized semantic DOM</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section 4: Process (Synthesis) -->
+        <section id="process" class="full-screen-section">
+            <div class="section-container">
+                <div class="badge">THE SYNTHESIS</div>
+                <h2 class="section-title">OUR FLOW</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-bar">
+                        <div class="timeline-progress"></div>
+                    </div>
+                    
+                    <div class="timeline-step" id="step-discover">
+                        <div class="step-marker">01</div>
+                        <div class="step-content glass-panel">
+                            <h3>DISCOVER</h3>
+                            <p>We trace your digital bottleneck nodes, audit system structures, and map programmatic requirements against business objectives.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step" id="step-architect">
+                        <div class="step-marker">02</div>
+                        <div class="step-content glass-panel">
+                            <h3>ARCHITECT</h3>
+                            <p>We construct decoupled database schemas, API graphs, and interaction loops to establish a complete structural system blueprint.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step" id="step-synthesize">
+                        <div class="step-marker">03</div>
+                        <div class="step-content glass-panel">
+                            <h3>SYNTHESIZE</h3>
+                            <p>Our engineers build with strict linting rules, continuous unit coverage, and rigid visual styling to output premium code assets.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step" id="step-deploy">
+                        <div class="step-marker">04</div>
+                        <div class="step-content glass-panel">
+                            <h3>DEPLOY & OPTIMIZE</h3>
+                            <p>We configure auto-scaling compute environments, load-balanced CDN layers, and autonomous telemetry sensors to monitor uptime.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Contact (Convergence) -->
+        <section id="contact" class="full-screen-section">
+            <div class="section-container contact-layout">
+                <div class="contact-info">
+                    <div class="badge">THE CONVERGENCE</div>
+                    <h2 class="section-title">LET'S BUILD<br><span class="gradient-text">THE FUTURE</span></h2>
+                    <p class="contact-sub">
+                        Have an ambitious system to architecture? Send us details of your digital vision and our system engineers will connect.
+                    </p>
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <span class="detail-label">SECURE EMAIL</span>
+                            <span class="detail-val">zenoraai.info@gmail.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">NETWORK NODE</span>
+                            <span class="detail-val">Remote</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrap glass-panel" id="form-container">
+                    <div class="form-glow"></div>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">NAME / CORPORATION</label>
+                            <input type="text" id="name" required placeholder="e.g. Atlas Corp" autocomplete="off">
+                            <span class="line-effect"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">SECURE EMAIL</label>
+                            <input type="email" id="email" required placeholder="e.g. developer@atlas.com" autocomplete="off">
+                            <span class="line-effect"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">PROJECT ARCHITECTURE</label>
+                            <textarea id="message" required rows="4" placeholder="Briefly describe the software, automation, or AI system you plan to deploy..."></textarea>
+                            <span class="line-effect"></span>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" id="form-submit-btn">
+                            <span class="btn-text">INITIALIZE LINK</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                    </form>
+                    <div id="form-success" class="hidden-form-state">
+                        <div class="success-icon">
+                            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14M22 4L12 14.01l-3-3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3>LINK INITIALIZED</h3>
+                        <p>Transmission received. Our core engine will respond shortly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <div class="footer-container">
+                <span class="footer-copy">&copy; 2026 ZENORA AI. ALL RIGHTS INTEGRATED.</span>
+                <div class="footer-network">
+                    <span class="status-dot"></span>
+                    <span class="status-text">NETWORK SECURED</span>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Custom Scripts -->
+    <script src="js/canvas.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

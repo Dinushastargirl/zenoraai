@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Zenora AI Case Studies & Projects</title>
+    <meta name="description" content="Explore Zenora AI's portfolio of immersive SaaS platforms, AI solutions, mobile apps, automation systems and web experiences.">
+    <meta property="og:title" content="Zenora AI Portfolio">
+    <meta property="og:image" content="assets/portfolio-hero.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Shared Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Ambient Canvas Background -->
+    <canvas id="intelligence-canvas"></canvas>
+    <div class="ambient-glow"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="assets/logo.png" alt="Zenora Logo" class="header-logo">
+                <span class="logo-text">ZENORA</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html#hero" class="nav-item">GENESIS</a>
+                <a href="index.html#vision" class="nav-item">VISION</a>
+                <a href="index.html#services-pin" class="nav-item">SPECTRUM</a>
+                <a href="index.html#process" class="nav-item">SYNTHESIS</a>
+                <a href="portfolio.html" class="nav-item active">PORTFOLIO</a>
+                <a href="index.html#contact" class="nav-item">CONVERGENCE</a>
+            </nav>
+            <div class="header-controls">
+                <button class="audio-toggle-btn" id="audio-toggle" title="Toggle Sound">
+                    <span class="sound-text">AMBIENT OFF</span>
+                    <div class="sound-wave" id="sound-visualizer">
+                        <span></span><span></span><span></span><span></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="hero-bg-img" style="background-image: url('assets/portfolio-hero.png')"></div>
+        <div class="hero-overlay"></div>
+        <div class="portfolio-hero-content">
+            <div class="badge port-badge" id="hero-badge">CASE STUDIES & SYSTEMS</div>
+            <h1 class="port-hero-title" id="hero-title">
+                <span>OUR</span>
+                <span class="gradient-text">BUILT</span>
+                <span>UNIVERSE</span>
+            </h1>
+            <p class="port-hero-sub" id="hero-sub">
+                A curated archive of digital systems, AI models, and engineered experiences — each project a precise intersection of technology and design.
+            </p>
+            <div class="hero-stats" id="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num" data-count="40">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">PROJECTS SHIPPED</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" data-count="18">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">AI SYSTEMS DEPLOYED</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" data-count="99">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">CLIENT RETENTION</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse-icon"><div class="wheel"></div></div>
+            <span>SCROLL TO EXPLORE</span>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="filter-section">
+        <div class="filter-container">
+            <div class="filter-label">FILTER BY:</div>
+            <div class="filter-tabs" id="filter-tabs">
+                <button class="filter-tab active" data-filter="all">ALL SYSTEMS</button>
+                <button class="filter-tab" data-filter="saas">SAAS</button>
+                <button class="filter-tab" data-filter="ai">AI / ML</button>
+                <button class="filter-tab" data-filter="mobile">MOBILE</button>
+                <button class="filter-tab" data-filter="automation">AUTOMATION</button>
+                <button class="filter-tab" data-filter="web">WEB</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section">
+        <div class="projects-grid" id="projects-grid">
+
+            <!-- Project 1: NovaSuite SaaS -->
+            <article class="project-card" data-category="saas" data-id="1">
+                <div class="card-img-wrap">
+                    <img src="assets/proj-saas.png" alt="NovaSuite Analytics Platform" class="card-img" loading="lazy">
+                    <div class="card-img-overlay">
+                        <button class="view-case-btn" data-id="1">
+                            <span>VIEW CASE STUDY</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <div class="card-meta">
+                        <span class="card-cat saas-cat">SAAS</span>
+                        <span class="card-year">2025</span>
+                    </div>
+                    <h3 class="card-proj-title">NovaSuite Analytics</h3>
+                    <p class="card-proj-desc">Multi-tenant cloud analytics platform with real-time data ingestion, predictive dashboards, and role-based access control for 200+ enterprise clients.</p>
+                    <div class="card-tech-stack">
+                        <span>Next.js</span><span>PostgreSQL</span><span>Redis</span><span>AWS Lambda</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2: CortexMind AI -->
+            <article class="project-card featured-card" data-category="ai" data-id="2">
+                <div class="card-img-wrap">
+                    <img src="assets/proj-ai.png" alt="CortexMind AI Platform" class="card-img" loading="lazy">
+                    <div class="card-img-overlay">
+                        <button class="view-case-btn" data-id="2">
+                            <span>VIEW CASE STUDY</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                    <div class="featured-tag">FEATURED</div>
+                </div>
+                <div class="card-info">
+                    <div class="card-meta">
+                        <span class="card-cat ai-cat">AI / ML</span>
+                        <span class="card-year">2025</span>
+                    </div>
+                    <h3 class="card-proj-title">CortexMind Intelligence</h3>
+                    <p class="card-proj-desc">Fine-tuned LLM agent network for enterprise document intelligence. Processes 50,000+ documents per hour with 97.4% extraction accuracy using RAG architecture.</p>
+                    <div class="card-tech-stack">
+                        <span>Python</span><span>LangChain</span><span>Pinecone</span><span>OpenAI API</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3: PulseApp Mobile -->
+            <article class="project-card" data-category="mobile" data-id="3">
+                <div class="card-img-wrap">
+                    <img src="assets/proj-mobile.png" alt="PulseApp Mobile" class="card-img" loading="lazy">
+                    <div class="card-img-overlay">
+                        <button class="view-case-btn" data-id="3">
+                            <span>VIEW CASE STUDY</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <div class="card-meta">
+                        <span class="card-cat mobile-cat">MOBILE</span>
+                        <span class="card-year">2024</span>
+                    </div>
+                    <h3 class="card-proj-title">PulseApp</h3>
+                    <p class="card-proj-desc">Cross-platform health intelligence application with AI-driven insights, wearable device sync, and offline-first SQLite data persistence across iOS and Android.</p>
+                    <div class="card-tech-stack">
+                        <span>React Native</span><span>SQLite</span><span>HealthKit</span><span>TensorFlow Lite</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 4: FlowMatrix Automation -->
+            <article class="project-card" data-category="automation" data-id="4">
+                <div class="card-img-wrap">
+                    <img src="assets/proj-automation.png" alt="FlowMatrix Automation" class="card-img" loading="lazy">
+                    <div class="card-img-overlay">
+                        <button class="view-case-btn" data-id="4">
+                            <span>VIEW CASE STUDY</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <div class="card-meta">
+                        <span class="card-cat auto-cat">AUTOMATION</span>
+                        <span class="card-year">2024</span>
+                    </div>
+                    <h3 class="card-proj-title">FlowMatrix Engine</h3>
+                    <p class="card-proj-desc">Enterprise-grade event-driven automation platform eliminating 12,000+ manual operations monthly. Integrates 40+ API nodes across CRM, ERP, and communication channels.</p>
+                    <div class="card-tech-stack">
+                        <span>Node.js</span><span>RabbitMQ</span><span>Zapier API</span><span>Webhook.io</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 5: Orbital Web Experience -->
+            <article class="project-card featured-card" data-category="web" data-id="5">
+                <div class="card-img-wrap">
+                    <img src="assets/proj-web.png" alt="Orbital Web Experience" class="card-img" loading="lazy">
+                    <div class="card-img-overlay">
+                        <button class="view-case-btn" data-id="5">
+                            <span>VIEW CASE STUDY</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                    <div class="featured-tag">FEATURED</div>
+                </div>
+                <div class="card-info">
+                    <div class="card-meta">
+                        <span class="card-cat web-cat">WEB</span>
+                        <span class="card-year">2025</span>
+                    </div>
+                    <h3 class="card-proj-title">Orbital Experience</h3>
+                    <p class="card-proj-desc">Immersive product showcase website with WebGL particle system, GSAP scroll-driven storytelling, and a spatial audio layer. Achieved 380% increase in user dwell time.</p>
+                    <div class="card-tech-stack">
+                        <span>Three.js</span><span>GSAP</span><span>WebGL</span><span>Web Audio API</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 6: VectorDB SaaS -->
+            <article class="project-card" data-category="saas" data-id="6">
+                <div class="card-img-wrap">
+                    <img src="assets/proj-saas.png" alt="VectorDB SaaS" class="card-img" loading="lazy">
+                    <div class="card-img-overlay">
+                        <button class="view-case-btn" data-id="6">
+                            <span>VIEW CASE STUDY</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <div class="card-meta">
+                        <span class="card-cat saas-cat">SAAS</span>
+                        <span class="card-year">2024</span>
+                    </div>
+                    <h3 class="card-proj-title">VectorDB Platform</h3>
+                    <p class="card-proj-desc">Managed vector database service for AI-native applications. Supports 10M+ embedding vectors with sub-10ms semantic search latency on a serverless architecture.</p>
+                    <div class="card-tech-stack">
+                        <span>Rust</span><span>HNSW</span><span>gRPC</span><span>Kubernetes</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 7: SynapseAgent AI -->
+            <article class="project-card" data-category="ai" data-id="7">
+                <div class="card-img-wrap">
+                    <img src="assets/proj-ai.png" alt="SynapseAgent AI" class="card-img" loading="lazy">
+                    <div class="card-img-overlay">
+                        <button class="view-case-btn" data-id="7">
+                            <span>VIEW CASE STUDY</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <div class="card-meta">
+                        <span class="card-cat ai-cat">AI / ML</span>
+                        <span class="card-year">2025</span>
+                    </div>
+                    <h3 class="card-proj-title">SynapseAgent</h3>
+                    <p class="card-proj-desc">Autonomous multi-agent framework for complex research tasks. Coordinates specialized sub-agents to generate synthesized reports from 200+ live data sources.</p>
+                    <div class="card-tech-stack">
+                        <span>Python</span><span>AutoGen</span><span>Tavily</span><span>Redis Pub/Sub</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 8: NexMobile App -->
+            <article class="project-card" data-category="mobile" data-id="8">
+                <div class="card-img-wrap">
+                    <img src="assets/proj-mobile.png" alt="NexMobile" class="card-img" loading="lazy">
+                    <div class="card-img-overlay">
+                        <button class="view-case-btn" data-id="8">
+                            <span>VIEW CASE STUDY</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <div class="card-meta">
+                        <span class="card-cat mobile-cat">MOBILE</span>
+                        <span class="card-year">2024</span>
+                    </div>
+                    <h3 class="card-proj-title">NexMobile Commerce</h3>
+                    <p class="card-proj-desc">High-conversion e-commerce Flutter app with AI-powered product recommendations, biometric checkout, and real-time inventory sync for 50,000+ SKUs.</p>
+                    <div class="card-tech-stack">
+                        <span>Flutter</span><span>Dart</span><span>Firebase</span><span>Stripe</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- No results state -->
+        <div class="no-results" id="no-results" style="display:none;">
+            <div class="no-results-icon">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p>No projects in this category yet.</p>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="portfolio-cta">
+        <div class="cta-content">
+            <div class="badge">START A PROJECT</div>
+            <h2>READY TO BUILD<br><span class="gradient-text">SOMETHING GREAT?</span></h2>
+            <p>Let's engineer your next digital system together.</p>
+            <a href="index.html#contact" class="cta-button primary-btn">
+                <span>INITIALIZE LINK</span>
+                <svg viewBox="0 0 24 24" class="btn-arrow"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <span class="footer-copy">&copy; 2026 ZENORA AI. ALL RIGHTS INTEGRATED.</span>
+            <div class="footer-network">
+                <span class="status-dot"></span>
+                <span class="status-text">NETWORK SECURED</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="project-modal glass-panel" id="project-modal">
+            <button class="modal-close" id="modal-close">
+                <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="modal-content" id="modal-content">
+                <!-- Dynamic content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/canvas.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+</html>
